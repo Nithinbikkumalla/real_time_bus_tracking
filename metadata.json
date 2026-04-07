@@ -1,0 +1,5 @@
+{
+  "name": "TransitTrack",
+  "description": "Real-time bus tracking platform for small cities and tier-2 towns.",
+  "requestFramePermissions": ["geolocation"]
+}
